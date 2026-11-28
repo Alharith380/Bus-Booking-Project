@@ -14,7 +14,7 @@ cd nest-backend
 copy .env.example .env   # عدّل القيم (MONGODB_URI، JWT_SECRET، TICKET_SECRET، ...)
 npm install
 npm run seed            # إنشاء admin + مدن + أنواع + مخططات + بولمانات + طاقم
-npm run dev             # تشغيل en mode développement (tsx watch)
+npm run dev             # تشغيل في وضع التطوير (tsx watch)
 ```
 
 ## السكربتات
